@@ -1,5 +1,5 @@
 # Signal-Processing-Zoo
-This git is dedicated for cloud storage and also showcase on my work on several signal processing techniques, not exclusively about signal processing system engineering, also encompass about pattern recognition, blind source separation, transformation, and more.
+This git is dedicated for cloud storage and also showcase on my work on several signal processing techniques, not exclusively about signal processing system engineering, also encompass about pattern recognition, blind source separation, transformation, and more. Not a signal and system course contents, instead the repo contains pragmatic code on digital signal processing and time series analysis
 
 ## 📌 Contents
 
