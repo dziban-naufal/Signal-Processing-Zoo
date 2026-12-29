@@ -3,12 +3,12 @@ This git is dedicated for cloud storage and also showcase on my work on several 
 
 ## 📌 Contents
 
-📌 R, L, C, and Op Amp: Signal processing agents you can touch
-📌 (TL:DR?) Brutal design on filter
-📌 Making sense higher-order moments for signals
-📌 Developing strategies in segmenting signals
-📌 The transformers
-📌 Causality and directionality of signals
-📌 Dynamic and Chaos
-📌 The significances of signal's composites
-📌 Blind source separation for signals
+📌 R, L, C, and Op Amp: Signal processing agents you can touch  
+📌 Filter design: conventional, statistical, and adaptive approach  
+📌 Making sense higher-order moments for signals  
+📌 Developing strategies in segmenting signals  
+📌 The transformers  
+📌 Causality and directionality of signals  
+📌 Dynamic and Chaos  
+📌 The significances of signal's composites  
+📌 Blind source separation for signals  
